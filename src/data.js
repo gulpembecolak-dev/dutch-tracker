@@ -1,482 +1,392 @@
-export const trackerData = [
-  {
-    day: 1,
-    date: 'vr 15 mei',
-    week: 1,
-    theme: 'AI in Hoger Onderwijs (NL)',
-    read: 'AI IN HOGER ONDERWIJS.pdf, p. 1-3',
-    write: 'Vat in je eigen woorden samen wat de auteur in de eerste pagina\'s beweert over AI in het onderwijs. Wat is de hoofdvraag?',
-  },
-  {
-    day: 2,
-    date: 'za 16 mei',
-    week: 1,
-    theme: 'AI in Hoger Onderwijs (NL)',
-    read: 'AI IN HOGER ONDERWIJS.pdf, p. 4-6',
-    write: 'Beschrijf één concreet moment in je eigen opleiding waar AI je werk beïnvloed heeft — positief of negatief. Wat veranderde aan je proces?',
-  },
-  {
-    day: 3,
-    date: 'zo 17 mei',
-    week: 1,
-    theme: 'AI in Hoger Onderwijs (NL)',
-    read: 'AI IN HOGER ONDERWIJS.pdf, p. 7-9',
-    write: 'Welke vaardigheden worden volgens jou belangrijker voor ontwerpers nu AI bestaat? En welke minder? Geef voor elk één voorbeeld.',
-  },
-  {
-    day: 4,
-    date: 'ma 18 mei',
-    week: 1,
-    theme: 'AI in Hoger Onderwijs (NL)',
-    read: 'AI IN HOGER ONDERWIJS.pdf, p. 10-12',
-    write: 'Stel: een docent verbiedt AI volledig in zijn vak. Schrijf een korte brief (≈10 zinnen) waarin je antwoordt — niet om te overtuigen, maar om je positie helder te maken.',
-  },
-  {
-    day: 5,
-    date: 'di 19 mei',
-    week: 1,
-    theme: 'AI in Hoger Onderwijs (NL)',
-    read: 'AI IN HOGER ONDERWIJS.pdf, p. 13-15',
-    write: 'Wat is voor jou het verschil tussen "AI gebruiken om sneller te werken" en "AI gebruiken om beter te denken"? Welke gebruik jij vaker, en waarom?',
-  },
-  {
-    day: 6,
-    date: 'wo 20 mei',
-    week: 1,
-    theme: 'AI in Hoger Onderwijs (NL)',
-    read: 'AI IN HOGER ONDERWIJS.pdf, p. 16-19',
-    write: 'Welke zin in het hele document blijft het meeste hangen? Schrijf hem letterlijk over, en leg in 5-7 zinnen uit waarom.',
-  },
-  {
-    day: 7,
-    date: 'do 21 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 1-4',
-    write: 'Wat verwacht je dat de auteur gaat zeggen over de relatie tussen creativiteit en data? Schrijf je verwachting op in 3-4 zinnen — je leest het later terug om te zien of het klopt.',
-  },
-  {
-    day: 8,
-    date: 'vr 22 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 5-8',
-    write: 'Beschrijf een datavisualisatie die je recent gezien hebt (in een krant, op Instagram, in een app). Wat werkte goed, wat niet?',
-  },
-  {
-    day: 9,
-    date: 'za 23 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 9-12',
-    write: 'Kan een datavisualisatie "mooi" zijn zonder informatief te zijn? Of omgekeerd? Neem een duidelijk standpunt in.',
-  },
-  {
-    day: 10,
-    date: 'zo 24 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 13-16',
-    write: 'Stel: je krijgt de opdracht om je eigen leerproces van het afgelopen semester te visualiseren. Welke vorm zou je kiezen, en waarom?',
-  },
-  {
-    day: 11,
-    date: 'ma 25 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 17-20',
-    write: 'Vergelijk twee manieren waarop AI kan helpen bij datavisualisatie. Welke vind jij eerlijker tegenover de kijker, en waarom?',
-  },
-  {
-    day: 12,
-    date: 'di 26 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 21-24',
-    write: 'Wat is voor jou het verschil tussen "data tonen" en "een verhaal vertellen met data"? Geef een voorbeeld van elk.',
-  },
-  {
-    day: 13,
-    date: 'wo 27 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 25-28',
-    write: 'Reflecteer: bij welk schoolproject heb je iets gevisualiseerd dat eigenlijk niet bedoeld was om gevisualiseerd te worden (een emotie, een proces, een idee)? Wat leerde je daaruit?',
-  },
-  {
-    day: 14,
-    date: 'do 28 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 29-32',
-    write: 'Beschrijf in detail één pagina of figuur uit dit document dat je verraste. Waarom?',
-  },
-  {
-    day: 15,
-    date: 'vr 29 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'creatvivteit data visulitaties.pdf, p. 33-37',
-    write: 'Welk woord of welke uitdrukking komt in dit document het vaakst terug? Wat zegt dat over de bedoeling van de auteur?',
-  },
-  {
-    day: 16,
-    date: 'za 30 mei',
-    week: 2,
-    theme: 'Creativiteit & datavisualisaties (NL)',
-    read: 'Geen nieuwe pagina\'s — blader terug door passages die je markeerde',
-    write: 'Synthese — wat zie je nu anders over creativiteit dan voor je dit las? Schrijf in 6-8 zinnen.',
-  },
-  {
-    day: 17,
-    date: 'zo 31 mei',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 1-4',
-    write: 'Wat verstaat de auteur onder "beeldcultuur"? Probeer het in je eigen woorden uit te leggen, alsof je het aan iemand uit een andere studierichting vertelt.',
-  },
-  {
-    day: 18,
-    date: 'ma 1 juni',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 5-8',
-    write: 'Welke beelden zie jij het vaakst op een dag — op straat, op je telefoon, in de school? Beschrijf je "beelddag" in 8-10 zinnen.',
-  },
-  {
-    day: 19,
-    date: 'di 2 juni',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 9-12',
-    write: 'Vergelijk de beeldcultuur in Antwerpen met die in een stad die je goed kent (Istanbul, een ander stad, een dorp). Wat valt op?',
-  },
-  {
-    day: 20,
-    date: 'wo 3 juni',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 13-16',
-    write: 'Welk beeld uit je eigen leven zou je in een museum willen zien hangen, en waarom?',
-  },
-  {
-    day: 21,
-    date: 'do 4 juni',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 17-20',
-    write: 'Beschrijf één straatbeeld uit Antwerpen alsof je het aan iemand in Turkije probeert uit te leggen. Welke Nederlandse woorden heb je nodig die niet vanzelfsprekend zijn?',
-  },
-  {
-    day: 22,
-    date: 'vr 5 juni',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 21-24',
-    write: 'Wat is het verschil tussen "een beeld bekijken" en "een beeld lezen"? Neem één concreet voorbeeld en pas beide manieren toe.',
-  },
-  {
-    day: 23,
-    date: 'za 6 juni',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 25-28',
-    write: 'Welke rol speelt AI vandaag in de beeldcultuur? Schrijf 3 observaties uit je eigen omgeving.',
-  },
-  {
-    day: 24,
-    date: 'zo 7 juni',
-    week: 3,
-    theme: 'Beeldcultuur Amsterdam (NL)',
-    read: 'beeldcultuur amsterdam.pdf, p. 29-32',
-    write: 'Vat het volledige document samen in maximaal 6 zinnen, alsof het de achterflap van een boek is.',
-  },
-  {
-    day: 25,
-    date: 'ma 8 juni',
-    week: 4,
-    theme: 'Reflective practice (Schön — EN lezen, NL schrijven)',
-    read: 'reflective practitioner - schon.pdf, p. 1-4 (EN)',
-    write: 'Wat verstaat Schön onder "reflection-in-action"? Leg het uit in je eigen Nederlandse woorden, met een voorbeeld uit je eigen ontwerppraktijk.',
-  },
-  {
-    day: 26,
-    date: 'di 9 juni',
-    week: 4,
-    theme: 'Reflective practice (Schön — EN lezen, NL schrijven)',
-    read: 'reflective practitioner - schon.pdf, p. 5-8 (EN)',
-    write: 'Wanneer reflecteer jij tijdens een ontwerp — vóór, tijdens, of na het maken? Beschrijf één concrete situatie waarin reflectie je werk veranderde.',
-  },
-  {
-    day: 27,
-    date: 'wo 10 juni',
-    week: 4,
-    theme: 'Reflective practice (Schön — EN lezen, NL schrijven)',
-    read: 'Schon1992_Article_DesigningAsReflectiveConversat.pdf, p. 1-6 (EN)',
-    write: 'Schön schrijft over ontwerpen als een "gesprek met materiaal". Wat is voor jou het materiaal waarmee je het vaakst spreekt? Schrijf in 8 zinnen.',
-  },
-  {
-    day: 28,
-    date: 'do 11 juni',
-    week: 4,
-    theme: 'Reflective practice (Schön — EN lezen, NL schrijven)',
-    read: 'Schon1992_Article_DesigningAsReflectiveConversat.pdf, p. 7-12 (EN)',
-    write: 'Beschrijf één moment waarin een tekening, schets of model je iets "vertelde" dat je niet had voorzien. Hoe reageerde je erop?',
-  },
-  {
-    day: 29,
-    date: 'vr 12 juni',
-    week: 4,
-    theme: 'Reflective practice (Schön — EN lezen, NL schrijven)',
-    read: 'Schon1992_Article_DesigningAsReflectiveConversat.pdf, p. 13-17 (EN)',
-    write: 'Hoe verandert Schöns idee van "gesprek met materiaal" wanneer dat materiaal door AI gegenereerd is? Schrijf je eerste gedachten op — dit kan een aanzet zijn voor je thesis.',
-  },
-  {
-    day: 30,
-    date: 'za 13 juni',
-    week: 5,
-    theme: 'Eindsynthese',
-    read: '236-YSK.pdf (4 p.) + blader door je eigen geschreven teksten van dag 1 t.e.m. dag 29',
-    write: 'Wat heeft 30 dagen schrijven met je Nederlands gedaan? Wat valt je op aan je eigen tekst van dag 1 versus dag 30? Schrijf zo lang als je wil — geen woordlimiet.',
-  },
-  {
-    day: 31,
-    date: 'zo 14 juni',
-    week: 6,
-    theme: 'Vlaamse praktijkstemmen',
-    read: 'Flanders DC: "Minder produceren, meer cureren" — eerste deel interview met Base Design Brussel. flandersdc.be/nl/magazine/ai-grafisch-ontwerper-base-design-kpot',
-    write: 'Reflectie op de zin "minder produceren, meer cureren" — past dat bij jouw werkweek? Schat eerlijk in: hoeveel uur per week ben jij producent versus curator?',
-  },
-  {
-    day: 32,
-    date: 'ma 15 juni',
-    week: 6,
-    theme: 'Vlaamse praktijkstemmen',
-    read: 'Flanders DC — tweede deel interview, met studio kpot',
-    write: 'Welke uitspraak van kpot herken je in je eigen werk, en welke niet? Geef voor elk één concreet voorbeeld uit een eigen project.',
-  },
-  {
-    day: 33,
-    date: 'di 16 juni',
-    week: 6,
-    theme: 'Vlaamse praktijkstemmen',
-    read: 'Tim Brys, "Met AI is iedereen creatief, dus is niemand het nog" (De Standaard / AI Lab VUB) — ai.vub.ac.be/de-standaard-met-ai-is-iedereen-creatief-dus-is-niemand-het-nog/',
-    write: 'Brys stelt dat creativiteit door AI gedevalueerd wordt. Ga je daar in mee, of niet? Schrijf je positie in 8-10 zinnen — geen "ja, maar" — neem een kant.',
-  },
-  {
-    day: 34,
-    date: 'wo 17 juni',
-    week: 6,
-    theme: 'Vlaamse praktijkstemmen',
-    read: 'MediaComm, "AI in grafisch ontwerp: hoe kunstmatige intelligentie creativiteit verandert" — mediacomm.be/ai-in-grafisch-ontwerp-hoe-kunstmatige-intelligentie/',
-    write: 'Vergelijk deze pragmatische blik met de filosofische blik van Brys (gisteren). Welke spreekt jou meer aan in dit moment, en waarom?',
-  },
-  {
-    day: 35,
-    date: 'do 18 juni',
-    week: 6,
-    theme: 'Synthese — Vlaamse vs. Nederlandse stem',
-    read: 'Geen nieuwe tekst — herlees je notities van dag 31-34',
-    write: 'Eerste indruk: is er een verschil tussen "de Vlaamse stem" en "de Nederlandse stem" over AI in design op basis van wat je tot nu las? Schrijf hypothetisch — je toetst dit later.',
-  },
-  {
-    day: 36,
-    date: 'vr 19 juni',
-    week: 6,
-    theme: 'AI als ontwerpmateriaal — AIxDesign',
-    read: 'AIxDesign (Nadia Piet) — about-pagina en één essay op aixdesign.co',
-    write: 'Piet noemt AI vaak "ontwerpmateriaal". Wat zou JIJ AI noemen — gereedschap, partner, materiaal, gesprekspartner, of iets anders? Argumenteer je keuze in 10 zinnen.',
-  },
-  {
-    day: 37,
-    date: 'za 20 juni',
-    week: 6,
-    theme: 'Eigen positie — eerste versie',
-    read: 'Geen leeswerk',
-    write: 'Schrijf in 200-300 woorden Nederlands een eerste versie van JOUW positie: wat is AI voor jou in ontwerp? Geen citaten, eigen woorden. Dit wordt later vergeleken met dag 60.',
-  },
-  {
-    day: 38,
-    date: 'zo 21 juni',
-    week: 7,
-    theme: 'Academische diepte — Nicenboim (TU Delft)',
-    read: 'Iohanna Nicenboim, "Designing-with AI: More-than-human Design in/through Practice" — abstract + NL stellingen. repository.tudelft.nl/file/File_97af0bb3-27fb-493f-9682-b518fc2f8191',
-    write: 'Wat verstaat Nicenboim onder "more-than-human design"? Vertaal het concept naar je eigen woorden, met een voorbeeld uit jouw eigen praktijk.',
-  },
-  {
-    day: 39,
-    date: 'ma 22 juni',
-    week: 7,
-    theme: 'Academische diepte — Nicenboim methodologie',
-    read: 'Nicenboim proefschrift — methodologie-hoofdstuk (browse), focus op één case study',
-    write: 'Welke onderzoeksmethode van Nicenboim zou je in je eigen scriptie kunnen toepassen? Beschrijf hoe je het zou aanpassen aan jouw context (grafisch ontwerp i.p.v. interactieontwerp).',
-  },
-  {
-    day: 40,
-    date: 'di 23 juni',
-    week: 7,
-    theme: 'Vocabulaire — Giaccardi "Rethink Design"',
-    read: 'Elisa Giaccardi e.a., "Rethink Design — A vocabulary for designing with AI" (TU Delft Open) — eerste 5 termen',
-    write: 'Kies één term uit het vocabulaire en pas hem toe op één van je eigen projecten (Zauberflöte, FREQUENTIE, of een ander). Werkt de term, of mist hij iets?',
-  },
-  {
-    day: 41,
-    date: 'wo 24 juni',
-    week: 7,
-    theme: 'Vocabulaire — Giaccardi vervolg',
-    read: 'Giaccardi, "Rethink Design" — termen 6-12',
-    write: 'Mis je een term in dit vocabulaire die je zou willen toevoegen? Schrijf zelf een definitie van een nieuwe term — geef hem een naam, definitie, en één voorbeeld.',
-  },
-  {
-    day: 42,
-    date: 'do 25 juni',
-    week: 7,
-    theme: 'AI als ontwerpmateriaal — Harbers',
-    read: 'Maaike Harbers, "Verantwoord ontwerp van toepassingen met kunstmatige intelligentie" — lectorale rede (NL). Creating 010 / Hogeschool Rotterdam.',
-    write: 'Harbers spreekt over "AI als ontwerpmateriaal". Welk ander materiaal gedraagt zich het meest zoals AI — klei, water, taal, glas? Vergelijk eigenschappen in 3 punten.',
-  },
-  {
-    day: 43,
-    date: 'vr 26 juni',
-    week: 7,
-    theme: 'Zachte waarden — Het Nieuwe Instituut',
-    read: '"Onmetelijk belangrijk — Kunstmatige intelligentie en de zachte waarden van architectuur" (HNI / TANGRAM) — nieuweinstituut.nl/projects/onmetelijk-belangrijk',
-    write: 'Welke "zachte waarden" in grafisch ontwerp kan AI niet vatten? Lijst er 5, met voor elk een uitleg van waarom AI ze mist.',
-  },
-  {
-    day: 44,
-    date: 'za 27 juni',
-    week: 7,
-    theme: 'Synthese — academische week',
-    read: 'Herlees alle notities van week 7',
-    write: 'Welke academische auteur (Nicenboim, Giaccardi, Harbers, HNI) komt het dichtst bij jouw eigen scriptie-idee? Geef drie precieze redenen waarom.',
-  },
-  {
-    day: 45,
-    date: 'zo 28 juni',
-    week: 8,
-    theme: 'Kritische stem — macht & Big Tech',
-    read: 'Marleen Stikker (Waag): "Uiteindelijk draait het om macht" — De Creatieve Coalitie. decreatievecoalitie.nl/nieuws/ai-deskundige-marleen-stikker-uiteindelijk-draait-het-om-macht',
-    write: 'Stikker pleit voor publieke AI-modellen. Wat kun JIJ als beginnende ontwerper hier concreet aan doen? Bedenk drie acties op studentenschaal.',
-  },
-  {
-    day: 46,
-    date: 'ma 29 juni',
-    week: 8,
-    theme: 'Praktische ethiek',
-    read: '"Werken met AI — Hulpmiddel, geen vervanger" — manifest De Creatieve Coalitie',
-    write: 'Schrijf drie eigen regels voor JOUW omgang met AI in je werk. Formuleer ze zoals een manifest: kort, scherp, gebiedende wijs.',
-  },
-  {
-    day: 47,
-    date: 'di 30 juni',
-    week: 8,
-    theme: 'Kritische tegenstem',
-    read: '"Dommer dan AI" — De Groene Amsterdammer (november 2025). groene.nl/artikel/dommer-dan-ai',
-    write: 'Beschrijf één moment waarin AI je "dommer" maakte — je dacht minder na omdat AI iets voor je deed. Wat kon je achteraf wel/niet meer zelf?',
-  },
-  {
-    day: 48,
-    date: 'wo 1 juli',
-    week: 8,
-    theme: 'Empirie — Boekman #143',
-    read: 'Boekman #143 "Kunst en AI" — inleiding + één hoofdartikel. boekman.nl/tijdschrift/boekman-143-kunst-en-ai/',
-    write: 'Welke cijfers uit Boekman springen eruit? Schrijf de top-3 op, met voor elk een interpretatie: wat zegt dit cijfer over de positie van de maker in 2026?',
-  },
-  {
-    day: 49,
-    date: 'do 2 juli',
-    week: 8,
-    theme: 'Empirie — Boekman enquête',
-    read: 'Boekman-enquête onder 713 makers — focus op resultaten',
-    write: '1 op 5 makers heeft minder opdrachten door GenAI. Stel je voor: jij studeert af in 2028. Hoe positioneer JIJ jezelf in deze veranderende markt? 8-10 zinnen.',
-  },
-  {
-    day: 50,
-    date: 'vr 3 juli',
-    week: 8,
-    theme: 'Praktijk — Julia Janssen',
-    read: 'Studio Julia Janssen — kies één project en lees de Nederlandse projectomschrijving. studiojuliajanssen.com',
-    write: 'Wat doet Janssen anders dan een typische "AI-kunstenaar" zoals Refik Anadol? Vergelijk visie en methode in twee korte alinea\'s.',
-  },
-  {
-    day: 51,
-    date: 'za 4 juli',
-    week: 8,
-    theme: 'Synthese — kritische week',
-    read: 'Geen nieuwe tekst — herlees notities van week 8',
-    write: 'Schrijf een korte dialoog (½ pagina) tussen Marleen Stikker en Iohanna Nicenboim. Wat zouden zij elkaar vragen over de toekomst van AI in design?',
-  },
-  {
-    day: 52,
-    date: 'zo 5 juli',
-    week: 9,
-    theme: 'Documentaire — verborgen kosten',
-    read: 'VPRO Tegenlicht, "De prijs van AI" (≈50 min). tegenlicht.vpro.nl/artikelen/de-prijs-van-ai-1',
-    write: 'De documentaire toont de verborgen kost van AI: data, arbeid, energie. Hoe verandert dit jouw kijk op de tools die je dagelijks gebruikt? Wees concreet — welke tool, welk gebruik?',
-  },
-  {
-    day: 53,
-    date: 'ma 6 juli',
-    week: 9,
-    theme: 'Talk — Bas van de Poel (Modem)',
-    read: 'Pakhuis de Zwijger, "Hoe kunstmatige intelligentie ons creatiever kan maken" met Bas van de Poel. dezwijger.nl/programma/hoe-kunstmatige-intelligentie-ons-creatiever-maakt',
-    write: 'Eén concrete uitspraak van Van de Poel die je is bijgebleven + jouw eerlijke reactie. Was hij overtuigend of te enthousiast voor zijn klanten (OpenAI, Google)?',
-  },
-  {
-    day: 54,
-    date: 'di 7 juli',
-    week: 9,
-    theme: 'Podcast — filosofische blik',
-    read: 'De Nieuwe Wereld podcast met Ad Verbrugge en Julia Janssen (≈90 min)',
-    write: 'Verbrugge is filosoof, Janssen ontwerper. Welk perspectief vond je waardevoller voor JOUW scriptie? Argumenteer met twee redenen.',
-  },
-  {
-    day: 55,
-    date: 'wo 8 juli',
-    week: 9,
-    theme: 'College — wat is originaliteit?',
-    read: 'Universiteit van Nederland, Maarten Lamers, "Kan AI een originele hit schrijven?" (≈20 min)',
-    write: 'Lamers vraagt wat "originaliteit" eigenlijk is. Geef jouw definitie van originaliteit in grafisch ontwerp anno 2026 — formuleer drie criteria.',
-  },
-  {
-    day: 56,
-    date: 'do 9 juli',
-    week: 9,
-    theme: 'Boek — Rasch, Frictie (begin)',
-    read: 'Miriam Rasch, "Frictie. Ethiek in tijden van dataïsme" — inleiding + hoofdstuk 1',
-    write: 'Rasch betoogt dat we wrijving nodig hebben. Beschrijf één recent ontwerpproces waarin wrijving je werk juist verbeterde, en één waarin gladheid het verpestte.',
-  },
-  {
-    day: 57,
-    date: 'vr 10 juli',
-    week: 9,
-    theme: 'Boek — Rasch, Frictie (midden)',
-    read: 'Rasch, "Frictie" — hoofdstuk 2 en 3',
-    write: 'Rasch koppelt dataïsme aan onthechting. Hoe kun je in een AI-workflow bewust "tegenwicht" bouwen tegen die onthechting? Drie concrete voorstellen.',
-  },
-  {
-    day: 58,
-    date: 'za 11 juli',
-    week: 9,
-    theme: 'Boek — Rasch, Frictie (slot)',
-    read: 'Rasch, "Frictie" — slothoofdstuk en epiloog',
-    write: 'Vat "Frictie" samen in 5 zinnen. Welke zin daarvan zou je openingsalinea van je scriptie kunnen worden?',
-  },
-  {
-    day: 59,
-    date: 'zo 12 juli',
-    week: 10,
-    theme: 'Eindsynthese — conceptmap',
-    read: 'Blader door alle notities van dag 31 t.e.m. dag 58. Teken op papier een conceptmap die auteurs en ideeën aan elkaar verbindt.',
-    write: 'Welke verbindingen tussen auteurs of ideeën ontstaan die je niet had verwacht? Beschrijf drie van die verrassende verbindingen.',
-  },
-  {
-    day: 60,
-    date: 'ma 13 juli',
-    week: 10,
-    theme: 'Eindmanifest — tweede versie',
-    read: 'Lees je eigen tekst van dag 37 (je eerste manifest) terug.',
-    write: 'Schrijf nu een tweede versie van JOUW positie — 300-400 woorden Nederlands. Wat is veranderd na 30 dagen lezen? Dit is een eerste serieuze draft voor je scriptie-inleiding.',
+/* ============================================================
+   Leesplan — Gülpembe's scriptie reading plan
+   Gebaseerd op /Users/admin/Desktop/THESIS/LEESPLAN.md
+   Regel: max 10 pagina's per dag · ~1 uur/dag
+   Start: vrijdag 15 mei 2026 = dag 1
+   ============================================================ */
+
+const START_DATE = new Date(2026, 4, 15); // mei = month 4 (0-indexed)
+const WEEKDAYS = ['zo', 'ma', 'di', 'wo', 'do', 'vr', 'za'];
+const MONTHS_NL = ['jan.', 'feb.', 'mrt.', 'apr.', 'mei', 'juni', 'juli', 'aug.', 'sep.', 'okt.', 'nov.', 'dec.'];
+
+function fmtDate(dayNumber) {
+  const d = new Date(START_DATE.getTime() + (dayNumber - 1) * 86400000);
+  return `${WEEKDAYS[d.getDay()]} ${d.getDate()} ${MONTHS_NL[d.getMonth()]}`;
+}
+
+function chunks(totalPages, perDay = 10, startPage = 1) {
+  const out = [];
+  let p = startPage;
+  while (p <= totalPages) {
+    const end = Math.min(p + perDay - 1, totalPages);
+    out.push([p, end]);
+    p = end + 1;
   }
+  return out;
+}
+
+/* ----------- plan secties (in volgorde) ----------- */
+const SECTIONS = [
+  // ====== FASE 1: Fundament (Schön) ======
+  {
+    phase: 1, theme: 'Fundament — Schön',
+    book: 'reflective practitioner - schon.pdf',
+    chunks: [[1, 8]],
+    prompts: [
+      'Wat verstaat Schön onder "reflection-in-action"? Schrijf in 3-4 zinnen je eerste begrip in eigen woorden.',
+    ],
+  },
+  {
+    phase: 1, theme: 'Fundament — Schön 1992',
+    book: 'Schon1992_Article_DesigningAsReflectiveConversat.pdf',
+    chunks: chunks(25),
+    prompts: [
+      'Schön beschrijft ontwerpen als een "gesprek met materiaal". Wat is voor jou het materiaal waarmee je het vaakst spreekt?',
+      'Beschrijf één moment uit een eigen ontwerp waar een schets of model je iets terugzei dat je niet had voorzien.',
+      'Hoe verandert Schöns metafoor wanneer het "materiaal" door AI gegenereerd wordt? Eerste gedachten — dit is een mogelijke scriptie-zin.',
+    ],
+  },
+  {
+    phase: 1, theme: 'Fundament — NL methodologie',
+    book: '236-YSK.pdf',
+    chunks: [[1, 4]],
+    prompts: [
+      'Welke Nederlandse termen werken voor Schöns ideeën? Maak een lijstje: NL-equivalenten voor reflection-in-action, back-talk, reframing.',
+    ],
+  },
+
+  // ====== FASE 2: AI als partner / materiaal ======
+  {
+    phase: 2, theme: 'Nicenboim — Designing-with AI',
+    book: 'Designing-with_AI_FINAL.pdf',
+    chunks: chunks(200),
+    prompts: [
+      'Vat dit deel in 3 zinnen — wat is Nicenboim\'s centrale claim hier?',
+      'Welke term wil je onthouden? Schrijf hem op + Nederlandse vertaling.',
+      'Wat is "more-than-human design" in je eigen woorden? Geef één voorbeeld uit je praktijk.',
+      'Welk citaat raakt je vandaag? Schrijf het over + paginanummer.',
+      'Welk verschil zie je tussen Nicenboim\'s "designing-with" en Schöns "reflective conversation"?',
+      'Welke pagina was vandaag het lastigst? Wat blokkeerde je begrip?',
+      'Welk concept zou je vandaag aan een klasgenoot uitleggen — en hoe?',
+      'Beschrijf hoe Nicenboim onderzoek doet. Past haar methode bij jouw apparaat-idee?',
+      'Wat zou je vandaag aan Nicenboim willen vragen?',
+      'Geef een eigen voorbeeld dat haar argument zou bevestigen of nuanceren.',
+    ],
+  },
+  {
+    phase: 2, theme: 'Nicenboim — propositions',
+    book: 'Nicenboim-Designing-with-AI-PhD.pdf',
+    chunks: chunks(12),
+    prompts: [
+      'De 12 stellingen. Welke 3 zou jij ook ondertekenen? Welke één is je het meest oneens? Waarom?',
+      'Schrijf je eigen stelling (1 zin) in dezelfde toon — over jouw apparaat-idee.',
+    ],
+  },
+  {
+    phase: 2, theme: 'Birk 2024 — Designer\'s stance',
+    book: 'Birk 2024 — Designer\'s Stance toward Generative AI (CHI)',
+    chunks: chunks(15),
+    prompts: [
+      'Welke "stance" past het meest bij jou — instrumenteel, kritisch, partner-relationeel? Argumenteer kort.',
+      'Hoe verschilt Birks framing van Nicenboim\'s? Welke neem jij over?',
+    ],
+  },
+  {
+    phase: 2, theme: 'Harbers — AI als ontwerpmateriaal',
+    book: 'Harbers-Verantwoord-ontwerp-AI.pdf',
+    chunks: chunks(30),
+    prompts: [
+      'Harbers spreekt over AI als ontwerpmateriaal. Welk fysiek materiaal lijkt er het meest op — klei, water, glas, taal? Waarom?',
+      'Welke Nederlandse term uit Harbers wil je gebruiken in je scriptie?',
+      'Geef een eigen voorbeeld waarin AI zich gedroeg als een "materiaal met eigen wil".',
+    ],
+  },
+
+  // ====== FASE 3: Kritische tegenstem ======
+  {
+    phase: 3, theme: 'Hicks — ChatGPT Is Bullshit',
+    book: 'Hicks 2024 — ChatGPT Is Bullshit',
+    chunks: chunks(12),
+    prompts: [
+      'Hicks gebruikt Frankfurt\'s "bullshit". Past dat woord bij jouw ervaring met AI-output? Waarom wel/niet?',
+      'Welk punt van Hicks zou je zelf in je scriptie willen overnemen?',
+    ],
+  },
+  {
+    phase: 3, theme: 'Birhane — Values Encoded (FAccT)',
+    book: 'Birhane 2021 — Values Encoded in ML Research',
+    chunks: chunks(15),
+    prompts: [
+      'Birhane stelt dat ML-papers waarden coderen die ze niet noemen. Welke "verborgen waarde" zie je in een tool die je dagelijks gebruikt?',
+      'Wat is haar zwakste argument? Geef één tegenvoorbeeld.',
+    ],
+  },
+  {
+    phase: 3, theme: 'Birhane — LAION audit',
+    book: 'Birhane 2021 — Multimodal Datasets Audit (LAION)',
+    chunks: chunks(30),
+    prompts: [
+      'Welke specifieke bevinding uit de audit schokt je het meest? Waarom?',
+      'Hoe verandert dit jouw kijk op AI-beeldgeneratie tools (Midjourney, Recraft)?',
+      'Schrijf één regel die je vanaf nu wil volgen in je eigen praktijk op basis van deze tekst.',
+    ],
+  },
+  {
+    phase: 3, theme: 'Stikker — Het Internet Is Stuk',
+    book: 'MarleenStikker-HetInternetIsStuk.pdf',
+    chunks: chunks(260),
+    prompts: [
+      'Welke gedachte van Stikker raakt je vandaag het meest? Schrijf het op + bladzijde.',
+      'Welk parallel zie je tussen het probleem dat Stikker beschrijft (2010s internet) en het AI-tijdperk?',
+      'Wat zou Stikker over generatieve AI zeggen, denk je? Speculeer in 3 zinnen.',
+      'Welke "macht" die Stikker noemt herken je in een tool die je gebruikt?',
+      'Een Nederlands woord/uitdrukking uit dit deel dat je wil onthouden.',
+      'Schrijf een korte tegenstem op een uitspraak die je vandaag las.',
+      'Wat zou Stikker een ontwerpstudent in 2026 willen meegeven?',
+    ],
+  },
+  {
+    phase: 3, theme: 'Rasch — Frictie (leesfragment)',
+    book: 'frictie.pdf',
+    chunks: chunks(24),
+    prompts: [
+      'Rasch betoogt dat we frictie nodig hebben. Beschrijf één recent ontwerpproces waarin wrijving je werk verbeterde.',
+      'Beschrijf één moment waarin gladheid (AI doet het voor je) je werk juist verzwakte.',
+      'Hoe bouw je in een AI-workflow bewust tegenwicht? Drie concrete voorstellen.',
+    ],
+  },
+
+  // ====== FASE 4: Technische basis (skim ok) ======
+  {
+    phase: 4, theme: 'Vaswani — Attention Is All You Need',
+    book: 'Vaswani 2017 — Attention Is All You Need (skim: abstract + 1+3)',
+    chunks: chunks(15),
+    prompts: [
+      'Skim-mode: vat in eigen woorden samen wat "attention" doet, alsof je het aan een ontwerpstudent uitlegt.',
+      'Welke metafoor uit ontwerpen helpt om transformers te begrijpen?',
+    ],
+  },
+  {
+    phase: 4, theme: 'Rombach — Latent Diffusion',
+    book: 'Rombach 2022 — Latent Diffusion (Stable Diffusion paper)',
+    chunks: chunks(25),
+    prompts: [
+      'Een latent space — hoe zou jij dit in 2 zinnen aan een 1GDM-student uitleggen?',
+      'Wat is het verschil tussen pixel-ruimte en latent-ruimte denken?',
+      'Welke implicatie heeft "diffusion in latent space" voor ontwerpers?',
+    ],
+  },
+  {
+    phase: 4, theme: 'Bommasani — Foundation Models',
+    book: 'Bommasani 2021 — Foundation Models (skim relevante secties)',
+    chunks: chunks(200),
+    prompts: [
+      'Skim-modus: zoek vandaag één sectie die specifiek over design / society raakt. Citeer + paginanummer.',
+      'Welke aanname in dit rapport voelt achterhaald in 2026?',
+      'Een eigen voorbeeld dat hun definitie van "foundation model" zou bevestigen.',
+      'Welke "downstream risk" geldt voor ontwerpers?',
+      'Wat zou je uit dit rapport willen citeren in je inleiding?',
+      'Een term uit dit deel waarvan je een Nederlandse vertaling zoekt.',
+    ],
+  },
+  {
+    phase: 4, theme: 'Yin — Multimodal Foundation Models Survey',
+    book: 'Yin 2023 — Multimodal Foundation Models Survey',
+    chunks: chunks(70),
+    prompts: [
+      'Welke modaliteit (tekst, beeld, audio, etc.) speelt in jouw apparaat-idee?',
+      'Een citaat over multimodale interactie + paginanummer.',
+      'Welke aanpak uit dit overzicht past het dichtst bij jouw idee?',
+      'Wat ontbreekt volgens jou in dit overzicht?',
+    ],
+  },
+
+  // ====== FASE 5: Apparaat-tools ======
+  {
+    phase: 5, theme: 'Ha — Sketch-RNN',
+    book: 'Ha 2017 — Sketch-RNN',
+    chunks: chunks(12),
+    prompts: [
+      'Co-tekenen: een AI die met je meeschetst. Hoe verschilt dit van een AI die voor je schetst?',
+      'Welke beperking van Sketch-RNN zou jij in jouw apparaat oplossen?',
+    ],
+  },
+  {
+    phase: 5, theme: 'Zhang — ControlNet',
+    book: 'Zhang 2023 — ControlNet',
+    chunks: chunks(15),
+    prompts: [
+      'ControlNet conditioneert generatie op een schets/diepte/pose. Welk type conditie zou jij in jouw apparaat willen?',
+      'Wat is het verschil tussen "controleren" en "samenwerken met" AI? Welke kant zit ControlNet?',
+    ],
+  },
+  {
+    phase: 5, theme: 'Pan — DragGAN',
+    book: 'Pan 2023 — DragGAN',
+    chunks: chunks(10),
+    prompts: [
+      'Directe manipulatie: jij sleept een punt, AI volgt. Voelt dit als "ontwerpen" of als "regisseren"?',
+    ],
+  },
+  {
+    phase: 5, theme: 'Shi — DragDiffusion',
+    book: 'Shi 2024 — DragDiffusion',
+    chunks: chunks(15),
+    prompts: [
+      'Vergelijk met DragGAN: wat is er beter? Wat is er verloren?',
+      'Welke gebruikerservaring zou jouw apparaat kunnen leren van DragDiffusion?',
+    ],
+  },
+  {
+    phase: 5, theme: 'Xing — DiffSketcher',
+    book: 'Xing 2023 — DiffSketcher',
+    chunks: chunks(10),
+    prompts: [
+      'Tekst-naar-vectorschets — jouw exacte gebied. Wat zou je in jouw apparaat anders doen?',
+    ],
+  },
+  {
+    phase: 5, theme: 'Wang — PromptCharm',
+    book: 'Wang 2024 — PromptCharm (mixed-initiative)',
+    chunks: chunks(15),
+    prompts: [
+      'Mixed-initiative: wie begint, wie volgt? Hoe zit dat in jouw apparaat?',
+      'Welk PromptCharm-element zou je overnemen? Welk weglaten?',
+    ],
+  },
+
+  // ====== FASE 6: HCI co-creativity ======
+  {
+    phase: 6, theme: 'Compton — Casual Creators',
+    book: 'Compton 2015 — Casual Creators (ICCC)',
+    chunks: chunks(10),
+    prompts: [
+      'Zou jouw apparaat een "casual creator" zijn volgens Compton\'s definitie? Argumenteer.',
+    ],
+  },
+  {
+    phase: 6, theme: 'Zamfirescu — Why Johnny Can\'t Prompt',
+    book: 'Zamfirescu 2023 — Why Johnny Can\'t Prompt',
+    chunks: chunks(15),
+    prompts: [
+      'Sterk empirisch bewijs dat prompts alleen niet werken. Citeer 1 bevinding + bladzijde.',
+      'Hoe versterkt dit jouw "multi-modal apparaat" argument?',
+    ],
+  },
+  {
+    phase: 6, theme: 'Wu — AI Chains',
+    book: 'Wu 2022 — AI Chains',
+    chunks: chunks(15),
+    prompts: [
+      'Decompositie van AI-interactie. Hoe zou jouw apparaat zo\'n keten kunnen ondersteunen?',
+      'Welke stap in een chain zou jij visueel laten gebeuren in plaats van talig?',
+    ],
+  },
+  {
+    phase: 6, theme: 'Suh — Sensecape',
+    book: 'Suh 2023 — Sensecape (ruimtelijke LLM-interface)',
+    chunks: chunks(15),
+    prompts: [
+      'Ruimtelijke organisatie van AI-output. Past dit bij jouw apparaat-denken?',
+      'Welke ruimtelijke metafoor zou jij gebruiken voor je apparaat?',
+    ],
+  },
+  {
+    phase: 6, theme: 'Jiao — Creativity Support with LLMs',
+    book: 'Jiao 2024 — Creativity Support with LLMs',
+    chunks: chunks(15),
+    prompts: [
+      'Schrijf-context, maar overdraagbaar naar visueel. Welke methode uit Jiao zou je toepassen op je eigen user-study?',
+      'Wat is een meetbare uitkomst die jij voor jouw apparaat zou willen weten?',
+    ],
+  },
+
+  // ====== FASE 7: Synthese & frontier ======
+  {
+    phase: 7, theme: 'Park — Generative Agents',
+    book: 'Park 2023 — Generative Agents',
+    chunks: chunks(20),
+    prompts: [
+      'Simulacra van mensen. Wat is voor jou het verschil met visuele co-creatie?',
+      'Welk element uit Park\'s simulatie zou jij kritisch tegenover plaatsen?',
+    ],
+  },
+  {
+    phase: 7, theme: 'Bubeck — Sparks of AGI',
+    book: 'Bubeck 2023 — Sparks of AGI (skim, lees om te bekritiseren)',
+    chunks: chunks(150),
+    prompts: [
+      'Welk voorbeeld in Bubeck\'s paper overschat AI? Argumenteer.',
+      'Welke claim zou je in je scriptie expliciet weerleggen?',
+      'Wat is een tegenexperiment dat Bubeck\'s bewering zou ondergraven?',
+      'Hoe positioneer jij je tegenover het AGI-frame?',
+      'Een citaat uit Bubeck dat laat zien hoe verwachtingen worden gemaakt.',
+    ],
+  },
+
+  // ====== FASE 8: Nederlandse taallaag ======
+  {
+    phase: 8, theme: 'Duursma — Machines met verbeeldingskracht',
+    book: 'Duursma-Machines-met-verbeeldingskracht.pdf',
+    chunks: chunks(108),
+    prompts: [
+      'Een Nederlands begrip uit Duursma dat je wil gebruiken in je scriptie.',
+      'Wat zou Duursma vandaag (2026) anders schrijven dan in 2019?',
+      'Vergelijk Duursma\'s toon met Stikker\'s. Welke voelt waarheidsgetrouwer?',
+      'Een eigen voorbeeld uit 2026 dat Duursma\'s argument versterkt of zwakt.',
+      'Welke claim is historisch achterhaald, welke is nog steeds raak?',
+    ],
+  },
+  {
+    phase: 8, theme: 'Beeldcultuur Amsterdam',
+    book: 'beeldcultuur amsterdam.pdf',
+    chunks: chunks(30),
+    prompts: [
+      'Hoe past de Antwerpse beeldcultuur in dit kader? Geef één eigen observatie.',
+      'Welke "zachte waarde" van beeldcultuur kan AI volgens jou niet vatten?',
+      'Een NL-uitdrukking uit dit deel die je wil onthouden.',
+    ],
+  },
+  {
+    phase: 8, theme: 'Creativiteit & datavisualisaties',
+    book: 'creatvivteit data visulitaties.pdf',
+    chunks: chunks(35),
+    prompts: [
+      'Een datavisualisatie die je recent zag — kun je hem nu anders analyseren?',
+      'Verschil tussen "data tonen" en "een verhaal vertellen met data" — geef voorbeelden.',
+      'Welk hoofdstuk-idee versterkt jouw apparaat-argument?',
+      'Een term/woord uit dit deel om te bewaren.',
+    ],
+  },
+  {
+    phase: 8, theme: 'AI in Hoger Onderwijs',
+    book: 'AI IN HOGER ONDERWIJS.pdf',
+    chunks: chunks(19),
+    prompts: [
+      'Hoe verschilt jouw opleiding in 2026 van wat dit document beschrijft?',
+      'Een aanbeveling uit dit rapport die je AP Hogeschool zou willen voorleggen.',
+    ],
+  },
 ];
+
+/* ----------- flatten naar dagelijkse entries ----------- */
+let _dayNum = 0;
+const _trackerData = [];
+for (const section of SECTIONS) {
+  for (let i = 0; i < section.chunks.length; i++) {
+    _dayNum++;
+    const [from, to] = section.chunks[i];
+    const promptIdx = i % section.prompts.length;
+    const pageRange = from === to ? `p. ${from}` : `p. ${from}-${to}`;
+    _trackerData.push({
+      day: _dayNum,
+      date: fmtDate(_dayNum),
+      week: Math.ceil(_dayNum / 7),
+      theme: `Fase ${section.phase} · ${section.theme}`,
+      read: `${section.book}, ${pageRange}`,
+      write: section.prompts[promptIdx],
+    });
+  }
+}
+
+export const trackerData = _trackerData;
